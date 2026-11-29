@@ -4,7 +4,6 @@ Ask questions about a CSV in plain English. An LLM agent writes SQL, runs it on 
 
 Built with Python, Gemini function calling, SQLite and Streamlit. The agent loop is written by hand, with no agent framework.
 
-![demo](screenshot.png)
 
 ## How it works
 
